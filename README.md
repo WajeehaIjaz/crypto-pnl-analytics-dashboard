@@ -5,9 +5,15 @@ Discover the relationship between market sentiment and trading success. This pro
 📊 Results
 
 Market sentiment shows a clear impact on trading performance
+
 Higher average PnL observed during Greed phases
+
 Win rate varies across sentiment levels, with more consistency in neutral/greed zones
+
 Positive correlation between Fear & Greed Index and profitability
+
 Larger trade sizes tend to yield higher returns (but with higher risk)
+
 A small group of traders contributes most of the overall profit
+
 Certain time periods show better trading performance
